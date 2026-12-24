@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://zaparcade.pages.dev/">
-  <img src="https://zaparcade.pages.dev/og-cover.png" alt="ZapArcade — 100 Free Instant-Play HTML5 Browser Games" width="100%" />
+  <img src="https://zaparcade.pages.dev/og-cover-100.png" alt="ZapArcade — 100 Free Instant-Play HTML5 Browser Games" width="100%" />
 </a>
 
 # ⚡ ZapArcade — 100 Free Instant-Play Browser Games
@@ -58,6 +58,12 @@
 ## 🌍 Available in 8 Languages
 
 [🇺🇸 English](https://zaparcade.pages.dev/) · [🇮🇩 Bahasa Indonesia](https://zaparcade.pages.dev/id/) · [🇪🇸 Español](https://zaparcade.pages.dev/es/) · [🇧🇷 Português](https://zaparcade.pages.dev/pt/) · [🇯🇵 日本語](https://zaparcade.pages.dev/ja/) · [🇰🇷 한국어](https://zaparcade.pages.dev/ko/) · [🇫🇷 Français](https://zaparcade.pages.dev/fr/) · [🇨🇳 中文](https://zaparcade.pages.dev/zh/)
+
+---
+
+## 🇮🇩 Main 100 Game Online Gratis (Bahasa Indonesia)
+
+Ingin main game seru langsung di HP atau PC tanpa download aplikasi? Kunjungi [**ZapArcade Indonesia**](https://zaparcade.pages.dev/id/) untuk memainkan 100 game HTML5 gratis, mulai dari [**Adu Penalti & Tendangan Bebas HD**](https://zaparcade.pages.dev/games/71-penalty-kick/), [**Catur Online 2 Pemain**](https://zaparcade.pages.dev/games/54-mini-chess/), [**Air Hockey 2P**](https://zaparcade.pages.dev/games/27-air-hockey-2p/), [**Tebak Kata 5 Huruf**](https://zaparcade.pages.dev/games/41-word-guess/), hingga [**Biliar 8-Ball**](https://zaparcade.pages.dev/games/77-mini-pool-8ball/).
 
 ---
 
