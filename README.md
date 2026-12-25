@@ -87,3 +87,10 @@ Enjoying 100 free games with zero downloads? Support future studio upgrades & ne
 *(Source code & game assets are maintained in a private studio repository. This showcase repository is for players & links only.)*
 
 </div>
+---
+
+## 🛠️ Technical Architecture
+
+- **Edge Delivery:** Deployed globally on Cloudflare Pages for sub-second loading across mobile and desktop.
+- **Backend & Leaderboards:** Cloudflare Pages Functions + Cloudflare D1 SQL database for leaderboards and analytics.
+- **Performance & Interactive Intro:** Lightweight vanilla HTML5/JS game runtime paired with a Rust/WebAssembly intro module.
